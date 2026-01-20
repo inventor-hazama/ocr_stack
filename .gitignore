@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments
+.venv/
+env/
+venv/
+mokuro_env/
+
+# Data & Outputs
+out/
+work/
+llm_output/
+*.log
+
+# Models (Heavy files)
+*.pt
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db

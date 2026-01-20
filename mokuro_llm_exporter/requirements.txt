@@ -1,0 +1,7 @@
+mokuro
+orjson
+pillow
+opencv-python
+numpy
+tqdm
+natsort

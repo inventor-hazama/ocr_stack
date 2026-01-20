@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+numpy
+orjson
+pillow
+tqdm
